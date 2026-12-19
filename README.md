@@ -81,6 +81,7 @@ API.
 | dannyg-sys               | [odoo-mcp-server](https://github.com/dannyg-sys/odoo-mcp-server)                         | —              | —            | Developer-oriented; 19 tools for server control, modules, tests and databases                                                                  |
 | krishnakantjoshi         | [odoo-osi-mcp](https://github.com/krishnakantjoshi/odoo-osi-mcp)                         | —              | —            | Unofficial; search and compare open-source Odoo/OCA modules before writing custom code                                                         |
 | nicolasramos             | [odooclaw-mcp](https://github.com/nicolasramos/odooclaw-mcp)                             | —              | —            | Standalone server for Odoo 18 over stdio; 129 tools with Pydantic validation; on PyPI as `odooclaw-mcp`                                        |
+| qordjr2037-ctrl          | [odoo-maintenance-mcp](https://github.com/qordjr2037-ctrl/odoo-maintenance-mcp)          | [App Store](https://apps.odoo.com/apps/modules/19.0/rentdesk_maintenance) | —            | Maintenance & property work-order MCP server for Odoo 17–20 (Node.js/npm, zero-dep): triage requests, JSON-RPC `maintenance.request`, QR links |
 
 ---
 
