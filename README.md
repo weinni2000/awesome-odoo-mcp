@@ -81,6 +81,7 @@ API.
 | dannyg-sys               | [odoo-mcp-server](https://github.com/dannyg-sys/odoo-mcp-server)                         | —              | —            | Developer-oriented; 19 tools for server control, modules, tests and databases                                                                  |
 | krishnakantjoshi         | [odoo-osi-mcp](https://github.com/krishnakantjoshi/odoo-osi-mcp)                         | —              | —            | Unofficial; search and compare open-source Odoo/OCA modules before writing custom code                                                         |
 | nicolasramos             | [odooclaw-mcp](https://github.com/nicolasramos/odooclaw-mcp)                             | —              | —            | Standalone server for Odoo 18 over stdio; 129 tools with Pydantic validation; on PyPI as `odooclaw-mcp`                                        |
+| - | - | [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
